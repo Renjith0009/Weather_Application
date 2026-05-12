@@ -1,3 +1,4 @@
+HEAD
 # Weather Search Application
 
 ## Overview
@@ -68,7 +69,7 @@ API endpoint:
 https://api.openweathermap.org/data/2.5/weather
 
 Replace the API key inside SearchBar.js:
-const API_KEY = "your_api_key_here";
+const API_KEY - "45da4a79d8091b2914fa722caceec306";
 
 ## Key Concepts Implemented
 
@@ -102,3 +103,9 @@ Location: Chennai, India
 --
 
 This project was built for learning React concepts including API integration, debouncing, infinite scroll, and state management.
+
+
+# Weather_Application
+A React-based search bar application that demonstrates efficient API handling using debouncing and infinite scrolling.
+
+ 102d42d2c307c970cd7876b1812b859ec90d68dd
